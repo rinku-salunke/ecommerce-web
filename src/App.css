@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/* src/index.css - Add these at the bottom */
+
+/* ===== RESPONSIVE UTILITIES ===== */
+
+/* Extra small devices (phones, less than 400px) */
+@media (max-width: 399px) {
+  .text-xxs {
+    font-size: 0.6rem;
+  }
+  .gap-xxs {
+    gap: 0.25rem;
+  }
+  .p-xxs {
+    padding: 0.25rem;
+  }
+}
+
+/* Hide scrollbar for category filters */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* Touch-friendly button sizes */
+@media (max-width: 640px) {
+  button, 
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  input, 
+  select, 
+  textarea {
+    font-size: 16px !important; /* Prevents iOS zoom */
+  }
+}
+
+/* Smooth transitions for mobile menu */
+.transition-max-height {
+  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
